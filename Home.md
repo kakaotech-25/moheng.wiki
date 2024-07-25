@@ -23,7 +23,7 @@
          </a>
       </td>
       <td align="center" style="max-width:10%;">
-         <span style="display:block; font-weight:bold;">Backend</span>
+         <span style="display:block; font-weight:bold;">Cloud</span>
          <a href="https://github.com/msung99">
             <img src="https://avatars.githubusercontent.com/u/109643814?v=4" width="140px;" height="140px" alt=""/>
             <br />
