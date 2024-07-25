@@ -19,7 +19,7 @@
          <a href="https://github.com/msung99">
             <img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="140px;" height="140px" alt=""/>
             <br />
-            <sub>하온(이민성)</sub>
+            <p font-size:50px>하온(이민성)</p>
          </a>
       </td>
       <td align="center" style="max-width:10%;">
