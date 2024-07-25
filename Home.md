@@ -41,17 +41,17 @@
       <td align="center" style="max-width:10%;">
          <span style="display:block; font-weight:bold;">AI</span>
          <a href="https://github.com/msung99">
-            <img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="120px;" height="150px" alt=""/>
+            <img src="https://avatars.githubusercontent.com/u/33196437?v=4" width="150px;" height="150px" alt=""/>
             <br />
-            <sub><b>msung99<br/>(Minsung Lee)</b></sub>
+            <p font-size:50px>dorothy(김도윤)</p>
          </a>
       </td>
       <td align="center" style="max-width:10%;">
          <span style="display:block; font-weight:bold;">AI</span>
          <a href="https://github.com/msung99">
-            <img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="120px;" height="150px" alt=""/>
+            <img src="https://avatars.githubusercontent.com/u/108274782?v=4" width="150px;" height="150px" alt=""/>
             <br />
-            <sub><b>msung99<br/>(Minsung Lee)</b></sub>
+            <p font-size:50px>mindy(권민선)</p>
          </a>
       </td>
    </tr> 
