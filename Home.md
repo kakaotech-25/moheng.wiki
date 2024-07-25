@@ -61,4 +61,4 @@
 
 저희 팀은 기술 블로그를 운영하고 있어요.
 
-![image](https://github.com/user-attachments/assets/22905b24-364c-4f4d-afeb-ecc5f9587315)
+![image](https://github.com/user-attachments/assets/4f131c92-294c-4a29-bb60-0bd988ed5221)
