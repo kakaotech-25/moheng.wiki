@@ -7,9 +7,9 @@
 
 ## [모행 팀이 슬기롭게 일하는 방법]()
 
-- [모행 팀의 협업 문화]()
-- [스프린트 가이드라인]()
-- [모행 팀 글쓰기 문화](https://github.com/msung99/Gatsby-Starter-Haon)
+- [🏡 모행 팀의 협업 문화]()
+- [⛳️ 스프린트 가이드라인]()
+- [📝 모행 팀 글쓰기 문화](https://github.com/msung99/Gatsby-Starter-Haon)
 
 ## [팀 컨벤션]()
 
