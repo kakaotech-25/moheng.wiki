@@ -11,7 +11,7 @@
          <a href="https://github.com/msung99">
             <img src="https://avatars.githubusercontent.com/u/56716976?v=4" width="140px;" height="140px" alt=""/>
             <br />
-            <sub><b>msung99<br/>lian(이다은)</b></sub>
+            <p font-size:50px>lian(이다은)</p>
          </a>
       </td>
       <td align="center" style="max-width:10%;">
