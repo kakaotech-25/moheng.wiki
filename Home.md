@@ -6,11 +6,11 @@
 
 <table>
    <tr>
-      <td align="center"><a href="https://github.com/msung99"><img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="150px;" height="170px" alt=""/><br /><sub><b>msung99<br/>(Minsung Lee)</b></sub></a></td>
-      <td align="center"><a href="https://github.com/msung99"><img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="150px;" height="170px" alt=""/><br /><sub><b>msung99<br/>(Minsung Lee)</b></sub></a></td>
-       <td align="center"><a href="https://github.com/msung99"><img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="150px;" height="170px" alt=""/><br /><sub><b>msung99<br/>(Minsung Lee)</b></sub></a></td>
-      <td align="center"><a href="https://github.com/msung99"><img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="150px;" height="170px" alt=""/><br /><sub><b>msung99<br/>(Minsung Lee)</b></sub></a></td>
-      <td align="center"><a href="https://github.com/msung99"><img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="150px;" height="170px" alt=""/><br /><sub><b>msung99<br/>(Minsung Lee)</b></sub></a></td>
-        <td align="center"><a href="https://github.com/msung99"><img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="150px;" height="200px" alt=""/><br /><sub><b>msung99<br/>(Minsung Lee)</b></sub></a></td>
+      <td align="center"><a href="https://github.com/msung99"><img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="150px;" height="150px" alt=""/><br /><sub><b>msung99<br/>(Minsung Lee)</b></sub></a></td>
+      <td align="center"><a href="https://github.com/msung99"><img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="150px;" height="150px" alt=""/><br /><sub><b>msung99<br/>(Minsung Lee)</b></sub></a></td>
+       <td align="center"><a href="https://github.com/msung99"><img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="150px;" height="150px" alt=""/><br /><sub><b>msung99<br/>(Minsung Lee)</b></sub></a></td>
+      <td align="center"><a href="https://github.com/msung99"><img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="150px;" height="150px" alt=""/><br /><sub><b>msung99<br/>(Minsung Lee)</b></sub></a></td>
+      <td align="center"><a href="https://github.com/msung99"><img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="150px;" height="150px" alt=""/><br /><sub><b>msung99<br/>(Minsung Lee)</b></sub></a></td>
+        <td align="center"><a href="https://github.com/msung99"><img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="150px;" height="150px" alt=""/><br /><sub><b>msung99<br/>(Minsung Lee)</b></sub></a></td>
    </tr> 
 </table>
