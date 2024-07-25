@@ -1,15 +1,6 @@
 
 ## [Home](https://github.com/kakaotech-25/moheng/wiki/)
 
-* [1차 스프린트 계획](https://github.com/kakaotech-25/moheng/wiki/1%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B8%B0%EB%A1%9D)
-* [1차 스프린트 계획](https://github.com/kakaotech-25/moheng/wiki/1%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B8%B0%EB%A1%9D)
-* [2차 스프린트 계획]()
-* [3차 스프린트 계획]()
-* [4차 스프린트 계획]()
-
-## Cat2
-
-* [5차 스프린트 계획]()
-* [6차 스프린트 계획]()
-* [7차 스프린트 계획]()
-* [8차 스프린트 계획]()
+- [✈️ 모행 팀원 소개](https://github.com/kakaotech-25/moheng/wiki/#%EF%B8%8F-moheng-%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
+- [📸 모행 기술 스택]()
+- [✍️ 모행 팀 기술 블로그]()
