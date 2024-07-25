@@ -1,22 +1,22 @@
 
-# [Home](https://github.com/kakaotech-25/moheng/wiki/)
+## [Home](https://github.com/kakaotech-25/moheng/wiki/)
 
 - [✈️ 모행 팀원 소개](https://github.com/kakaotech-25/moheng/wiki/#%EF%B8%8F-moheng-%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
 - [📸 모행 기술 스택]()
 - [✍️ 모행 팀 기술 블로그]()
 
-# [모행 팀이 슬기롭게 일하는 방법]()
+## [모행 팀이 슬기롭게 일하는 방법]()
 
 - [모행 팀의 협업 문화]()
 - [스프린트 가이드라인]()
 
-# [팀 컨벤션]()
+## [팀 컨벤션]()
 
 - [Issue 작성 가이드라인]()
 - [PR 작성 가이드라인]()
 - [모행 팀의 Git Flow & 브랜치 전략]()
 
-# [⛳️ 스프린트 계획 및 기록]()
+## [⛳️ 스프린트 계획 및 기록]()
 
 - [1차 스프린트]()
 - [2차 스프린트]()
