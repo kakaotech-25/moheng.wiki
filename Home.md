@@ -1,6 +1,6 @@
 
 
-![image](https://github.com/user-attachments/assets/01b0a9c9-a208-4d4d-9060-5ef51c06dbf9){: width="100" height="100"}
+![image](https://github.com/user-attachments/assets/01b0a9c9-a208-4d4d-9060-5ef51c06dbf9)
 
 # 모행🌈 팀원 소개
 
