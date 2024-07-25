@@ -7,14 +7,6 @@
 <table>
    <tr>
       <td align="center">
-         <span style="display:block; font-weight:bold;">Backend</span>
-         <a href="https://github.com/msung99">
-            <img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="150px;" height="150px" alt=""/>
-            <br />
-            <sub><b>msung99<br/>(Minsung Lee)</b></sub>
-         </a>
-      </td>
-      <td align="center">
          <span style="display:block; font-weight:bold;">Frontend</span>
          <a href="https://github.com/msung99">
             <img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="150px;" height="150px" alt=""/>
@@ -23,7 +15,7 @@
          </a>
       </td>
       <td align="center">
-         <span style="display:block; font-weight:bold;">Full Stack</span>
+         <span style="display:block; font-weight:bold;">Backend</span>
          <a href="https://github.com/msung99">
             <img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="150px;" height="150px" alt=""/>
             <br />
@@ -31,7 +23,7 @@
          </a>
       </td>
       <td align="center">
-         <span style="display:block; font-weight:bold;">DevOps</span>
+         <span style="display:block; font-weight:bold;">AI</span>
          <a href="https://github.com/msung99">
             <img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="150px;" height="150px" alt=""/>
             <br />
@@ -39,7 +31,7 @@
          </a>
       </td>
       <td align="center">
-         <span style="display:block; font-weight:bold;">Data Scientist</span>
+         <span style="display:block; font-weight:bold;">AI</span>
          <a href="https://github.com/msung99">
             <img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="150px;" height="150px" alt=""/>
             <br />
@@ -47,7 +39,15 @@
          </a>
       </td>
       <td align="center">
-         <span style="display:block; font-weight:bold;">UI/UX Designer</span>
+         <span style="display:block; font-weight:bold;">Cloud</span>
+         <a href="https://github.com/msung99">
+            <img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="150px;" height="150px" alt=""/>
+            <br />
+            <sub><b>msung99<br/>(Minsung Lee)</b></sub>
+         </a>
+      </td>
+      <td align="center">
+         <span style="display:block; font-weight:bold;">Cloud</span>
          <a href="https://github.com/msung99">
             <img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="150px;" height="150px" alt=""/>
             <br />
