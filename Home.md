@@ -61,4 +61,4 @@
 
 저희 팀은 기술 블로그를 운영하고 있어요.
 
-https://github.com/msung99/Gatsby-Starter-Haon
+![image](https://github.com/user-attachments/assets/22905b24-364c-4f4d-afeb-ecc5f9587315)
