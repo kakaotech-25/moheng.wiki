@@ -33,9 +33,9 @@
       <td align="center" style="max-width:10%;">
          <span style="display:block; font-weight:bold;">Cloud</span>
          <a href="https://github.com/msung99">
-            <img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="150px;" height="150px" alt=""/>
+            <img src="https://avatars.githubusercontent.com/u/128125865?v=4" width="150px;" height="150px" alt=""/>
             <br />
-            <sub><b>msung99<br/>(Minsung Lee)</b></sub>
+            <p font-size:50px>ella(오지영)</p>
          </a>
       </td>
       <td align="center" style="max-width:10%;">
