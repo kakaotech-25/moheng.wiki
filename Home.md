@@ -9,9 +9,9 @@
       <td align="center" style="max-width:10%;">
          <span style="display:block; font-weight:bold;">Frontend</span>
          <a href="https://github.com/msung99">
-            <img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="140px;" height="140px" alt=""/>
+            <img src="https://avatars.githubusercontent.com/u/56716976?v=4" width="140px;" height="140px" alt=""/>
             <br />
-            <sub><b>msung99<br/>(Minsung Lee)</b></sub>
+            <sub><b>msung99<br/>lian(이다은)</b></sub>
          </a>
       </td>
       <td align="center" style="max-width:10%;">
