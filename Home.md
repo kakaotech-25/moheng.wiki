@@ -9,7 +9,7 @@
       <td align="center" style="max-width:10%;">
          <span style="display:block; font-weight:bold;">Frontend</span>
          <a href="https://github.com/msung99">
-            <img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="120px;" height="120px" alt=""/>
+            <img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="140px;" height="140px" alt=""/>
             <br />
             <sub><b>msung99<br/>(Minsung Lee)</b></sub>
          </a>
@@ -17,7 +17,7 @@
       <td align="center" style="max-width:10%;">
          <span style="display:block; font-weight:bold;">Backend</span>
          <a href="https://github.com/msung99">
-            <img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="120px;" height="120px" alt=""/>
+            <img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="140px;" height="140px" alt=""/>
             <br />
             <sub><b>msung99<br/>(Minsung Lee)</b></sub>
          </a>
