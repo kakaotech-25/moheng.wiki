@@ -6,7 +6,7 @@
 
 <table style="width:100%; table-layout:fixed;">
    <tr>
-      <td align="center" style="max-width:16.66%;">
+      <td align="center" style="max-width:10%;">
          <span style="display:block; font-weight:bold;">Frontend</span>
          <a href="https://github.com/msung99">
             <img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="150px;" height="150px" alt=""/>
@@ -14,7 +14,7 @@
             <sub><b>msung99<br/>(Minsung Lee)</b></sub>
          </a>
       </td>
-      <td align="center" style="max-width:16.66%;">
+      <td align="center" style="max-width:10%;">
          <span style="display:block; font-weight:bold;">Backend</span>
          <a href="https://github.com/msung99">
             <img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="150px;" height="150px" alt=""/>
@@ -22,7 +22,7 @@
             <sub><b>msung99<br/>(Minsung Lee)</b></sub>
          </a>
       </td>
-      <td align="center" style="max-width:16.66%;">
+      <td align="center" style="max-width:10%;">
          <span style="display:block; font-weight:bold;">Cloud, Devops</span>
          <a href="https://github.com/msung99">
             <img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="150px;" height="150px" alt=""/>
@@ -30,7 +30,7 @@
             <sub><b>msung99<br/>(Minsung Lee)</b></sub>
          </a>
       </td>
-      <td align="center" style="max-width:16.66%;">
+      <td align="center" style="max-width:10%;">
          <span style="display:block; font-weight:bold;">Cloud, Devops</span>
          <a href="https://github.com/msung99">
             <img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="150px;" height="150px" alt=""/>
@@ -38,18 +38,18 @@
             <sub><b>msung99<br/>(Minsung Lee)</b></sub>
          </a>
       </td>
-      <td align="center" style="max-width:16.66%;">
+      <td align="center" style="max-width:10%;">
          <span style="display:block; font-weight:bold;">Artifical Intelligence</span>
          <a href="https://github.com/msung99">
-            <img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="150px;" height="150px" alt=""/>
+            <img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="120px;" height="150px" alt=""/>
             <br />
             <sub><b>msung99<br/>(Minsung Lee)</b></sub>
          </a>
       </td>
-      <td align="center" style="max-width:16.66%;">
+      <td align="center" style="max-width:10%;">
          <span style="display:block; font-weight:bold;">Artifical Intelligence</span>
          <a href="https://github.com/msung99">
-            <img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="150px;" height="150px" alt=""/>
+            <img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="120px;" height="150px" alt=""/>
             <br />
             <sub><b>msung99<br/>(Minsung Lee)</b></sub>
          </a>
