@@ -19,7 +19,7 @@
          <a href="https://github.com/msung99">
             <img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="140px;" height="140px" alt=""/>
             <br />
-            <sub><b>msung99<br/>(Minsung Lee)</b></sub>
+            <sub><b>msung99<br/>하온(이민성)</b></sub>
          </a>
       </td>
       <td align="center" style="max-width:10%;">
