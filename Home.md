@@ -25,7 +25,7 @@
       <td align="center" style="max-width:10%;">
          <span style="display:block; font-weight:bold;">Cloud</span>
          <a href="https://github.com/msung99">
-            <img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="180px;" height="150px" alt=""/>
+            <img src="https://avatars.githubusercontent.com/u/109643814?v=4" width="180px;" height="150px" alt=""/>
             <br />
             <sub><b>msung99<br/>(Minsung Lee)</b></sub>
          </a>
