@@ -2,7 +2,7 @@
 
 ![image](https://github.com/user-attachments/assets/01b0a9c9-a208-4d4d-9060-5ef51c06dbf9)
 
-## Moheng🌈 팀원 소개
+## ✈️ Moheng 팀원 소개
 
 <table style="width:100%; table-layout:fixed;">
    <tr>
@@ -57,6 +57,6 @@
    </tr> 
 </table>
 
-## ✈️ 모행 팀 전용 기술 블로그
+## ✍️ 모행 팀 전용 기술 블로그
 
 저희 팀은 기술 블로그를 운영하고 있어요.
