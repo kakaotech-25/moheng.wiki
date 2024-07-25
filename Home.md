@@ -39,7 +39,7 @@
          </a>
       </td>
       <td align="center" style="max-width:10%;">
-         <span style="display:block; font-weight:bold;">AI/span>
+         <span style="display:block; font-weight:bold;">AI</span>
          <a href="https://github.com/msung99">
             <img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="120px;" height="150px" alt=""/>
             <br />
