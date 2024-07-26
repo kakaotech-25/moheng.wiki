@@ -9,7 +9,7 @@
       <td align="center" style="max-width:10%;">
          <span style="display:block; font-weight:bold;">Frontend</span>
          <a href="https://github.com/LEE-DA-EUN">
-            <img src="https://avatars.githubusercontent.com/u/56716976?v=4" width="140px;" height="140px" alt=""/>
+            <img src="https://avatars.githubusercontent.com/u/56716976?v=4" width="140px;" height="130px" alt=""/>
             <br />
             <p font-size:50px>lian(이다은)</p>
          </a>
@@ -17,7 +17,7 @@
       <td align="center" style="max-width:10%;">
          <span style="display:block; font-weight:bold;">Backend</span>
          <a href="https://github.com/msung99">
-            <img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="140px;" height="140px" alt=""/>
+            <img src="https://avatars.githubusercontent.com/u/88240193?v=4" width="140px;" height="130px" alt=""/>
             <br />
             <p font-size:50px>haon(이민성)</p>
          </a>
@@ -25,7 +25,7 @@
       <td align="center" style="max-width:10%;">
          <span style="display:block; font-weight:bold;">Cloud</span>
          <a href="https://github.com/JaeJunday">
-            <img src="https://avatars.githubusercontent.com/u/109643814?v=4" width="140px;" height="140px" alt=""/>
+            <img src="https://avatars.githubusercontent.com/u/109643814?v=4" width="140px;" height="130px" alt=""/>
             <br />
             <p font-size:50px>leo(김재준)</p>
          </a>
@@ -33,7 +33,7 @@
       <td align="center" style="max-width:10%;">
          <span style="display:block; font-weight:bold;">Cloud</span>
          <a href="https://github.com/rimeir">
-            <img src="https://avatars.githubusercontent.com/u/128125865?v=4" width="150px;" height="150px" alt=""/>
+            <img src="https://avatars.githubusercontent.com/u/128125865?v=4" width="150px;" height="130px" alt=""/>
             <br />
             <p font-size:50px>ella(오지영)</p>
          </a>
@@ -41,7 +41,7 @@
       <td align="center" style="max-width:10%;">
          <span style="display:block; font-weight:bold;">AI</span>
          <a href="https://github.com/Do-yoon">
-            <img src="https://avatars.githubusercontent.com/u/33196437?v=4" width="150px;" height="150px" alt=""/>
+            <img src="https://avatars.githubusercontent.com/u/33196437?v=4" width="150px;" height="130px" alt=""/>
             <br />
             <p font-size:50px>dorothy(김도윤)</p>
          </a>
@@ -49,7 +49,7 @@
       <td align="center" style="max-width:10%;">
          <span style="display:block; font-weight:bold;">AI</span>
          <a href="https://github.com/1013115">
-            <img src="https://avatars.githubusercontent.com/u/108274782?v=4" width="150px;" height="150px" alt=""/>
+            <img src="https://avatars.githubusercontent.com/u/108274782?v=4" width="150px;" height="130px" alt=""/>
             <br />
             <p font-size:50px>mindy(권민선)</p>
          </a>
