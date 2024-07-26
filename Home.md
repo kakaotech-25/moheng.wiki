@@ -63,4 +63,4 @@
 
 (사진 임의로 추가)
 
-![image](https://github.com/user-attachments/assets/4f131c92-294c-4a29-bb60-0bd988ed5221)
+![image](https://github.com/user-attachments/assets/33c2d5af-2c80-404e-a9ef-8939af389f78)
