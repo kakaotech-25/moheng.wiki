@@ -5,11 +5,6 @@
 ## ✈️ Moheng 팀원 소개
 <table style="width:100%; table-layout:fixed;">
    <tr>
-      <style>
-         a>img {
-            object-fit: cover;
-         }
-      </style>
       <td align="center" style="max-width:10%;">
          <span style="display:block; font-weight:bold;">Frontend</span>
          <a href="https://github.com/LEE-DA-EUN">
