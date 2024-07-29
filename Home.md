@@ -3,10 +3,12 @@
 ![image](https://github.com/user-attachments/assets/01b0a9c9-a208-4d4d-9060-5ef51c06dbf9)
 
 ## ✈️ Moheng 팀원 소개
-img {
-   object-fit: cover;
-}
 <table style="width:100%; table-layout:fixed;">
+   <style>
+      a>img {
+         object-fit: cover;
+      }
+   </style>
    <tr>
       <td align="center" style="max-width:10%;">
          <span style="display:block; font-weight:bold;">Frontend</span>
