@@ -62,7 +62,7 @@
 - 고령인과 아이 뿐 아니라 장애인이 이용할 수 있는 여행지를 추천하는 기능를 제공합니다.
 - 추천해준 여행지를 기반으로 간단한 여행 계획을 세울 수 있습니다.
 
-[서비스 상세](https://github.com/kakaotech-25/moheng/wiki/%EB%AA%A8%ED%96%89-%ED%8C%80-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%83%81%EC%84%B8)
+[📖 서비스 상세](https://github.com/kakaotech-25/moheng/wiki/%EB%AA%A8%ED%96%89-%ED%8C%80-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%83%81%EC%84%B8)
 
 ## ✍️ 모행 팀 전용 기술 블로그
 
