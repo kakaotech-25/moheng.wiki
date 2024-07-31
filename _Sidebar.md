@@ -16,7 +16,7 @@
 
 - [모행 팀의 Git Flow & 브랜치 전략을 소개합니다.]()
 - [Issue 작성 가이드라인](https://github.com/kakaotech-25/moheng/wiki/%EC%9D%B4%EC%8A%88-%EC%9E%91%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C%EB%9D%BC%EC%9D%B8)
-- [PR 작성 가이드라인]()
+- [PR 작성 가이드라인](https://github.com/kakaotech-25/moheng/wiki/PR-%EC%9E%91%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C%EB%9D%BC%EC%9D%B8)
 - [코드 컨벤션]()
 
 ## [작업 내용 문서화]()
