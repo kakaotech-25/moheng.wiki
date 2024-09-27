@@ -28,8 +28,8 @@
 
 ## [1차 데모 마감 그 후의 이야기]()
 
-- [1차 스프린트](./)
-- [2차 스프린트](./)
+- [1차 스프린트 9/25 ~ 10/1](https://github.com/kakaotech-25/moheng/wiki/2%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-(9.25-~-10.1))
+- [2차 스프린트 10/1 ~ ](./)
 
 ## [태스크 계획 및 기록](https://github.com/kakaotech-25/moheng/wiki/태스크-계획-및-기록)
 
